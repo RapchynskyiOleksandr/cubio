@@ -35,7 +35,7 @@ The legal basis is your consent (Article 6(1)(a) of the GDPR).
 
 ### Who processes them
 
-The statistics are processed for us by PostHog, Inc. (USA) under a data processing agreement that requires it to protect the data and use it only on our instructions. The data is stored in the European Union. PostHog and its [subprocessors](https://posthog.com/subprocessors) may process it in other countries, including the USA, under the safeguards required by EU law, such as the Standard Contractual Clauses. See also [PostHog's privacy policy](https://posthog.com/privacy).
+The statistics are processed for us by PostHog, Inc. (USA) under a data processing agreement that requires it to use the data only on our instructions and to give it the same or equal protection as this policy. The data is stored in the European Union. PostHog and its [subprocessors](https://posthog.com/subprocessors) may process it in other countries, including the USA, under the safeguards required by EU law, such as the Standard Contractual Clauses. See also [PostHog's privacy policy](https://posthog.com/privacy).
 
 ### How long they are kept
 
