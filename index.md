@@ -1,16 +1,16 @@
 ---
-title: Cubio Support
+title: Cubity Support
 ---
 
-# Cubio Support
+# Cubity Support
 
-Cubio is a focus timer for the Mac with a voxel cat.
+Cubity is a focus timer for the Mac with a voxel cat.
 
-Questions, problems or ideas? Write to [cubiotime@gmail.com](mailto:cubiotime@gmail.com). Please add your macOS version and the version of Cubio, shown in Settings next to About.
+Questions, problems or ideas? Write to [cubiotime@gmail.com](mailto:cubiotime@gmail.com). Please add your macOS version and the version of Cubity, shown in Settings next to About.
 
-## Cubio Pro is not active after a purchase
+## Cubity Pro is not active after a purchase
 
-Open Settings in Cubio and click Restore Purchases. Use the same Apple Account the purchase was made with.
+Open Settings in Cubity and click Restore Purchases. Use the same Apple Account the purchase was made with.
 
 ## How to cancel a subscription
 
