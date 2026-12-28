@@ -56,7 +56,7 @@ If you contact support, we receive your email address and what you write, and us
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct or delete your personal data, to restrict or object to its processing, to receive a copy of it, and to complain to your data protection authority. To use these rights, write to [sasharapchynskyi@gmail.com](mailto:sasharapchynskyi@gmail.com).
+Depending on where you live, you may have the right to access, correct or delete your personal data, to restrict or object to its processing, to receive a copy of it, and to complain to your data protection authority. To use these rights, write to [cubity.app@gmail.com](mailto:cubity.app@gmail.com).
 
 ## Children
 
@@ -68,4 +68,4 @@ If this policy changes, we will publish the new version on this page with a new 
 
 ## Contact
 
-Oleksandr Rapchynskyi, [sasharapchynskyi@gmail.com](mailto:sasharapchynskyi@gmail.com)
+Oleksandr Rapchynskyi, [cubity.app@gmail.com](mailto:cubity.app@gmail.com)

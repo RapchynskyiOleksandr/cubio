@@ -6,7 +6,7 @@ title: Cubity Support
 
 Cubity is a focus timer for the Mac with a little companion made of cubes.
 
-Questions, problems or ideas? Write to [sasharapchynskyi@gmail.com](mailto:sasharapchynskyi@gmail.com). Please add your macOS version and the version of Cubity, shown in Settings next to About.
+Questions, problems or ideas? Write to [cubity.app@gmail.com](mailto:cubity.app@gmail.com). Please add your macOS version and the version of Cubity, shown in Settings next to About.
 
 ## Cubity Pro is not active after a purchase
 
